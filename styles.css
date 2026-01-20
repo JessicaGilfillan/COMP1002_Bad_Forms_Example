@@ -1,0 +1,102 @@
+/* ===== General Page Styles ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    background: #f5f5f5;
+  }
+  
+  h1 {
+    margin-bottom: 10px;
+  }
+  
+  .bad-form {
+    background: white;
+    padding: 20px;
+    margin-bottom: 40px;
+    border: 1px solid #ccc;
+  }
+  
+  /* ===== Bad Form #1: Endless Signup ===== */
+  .bad-form--long label {
+    display: block;
+    margin-top: 10px;
+  }
+  
+  /* BAD UX: Dense layout with no breathing room */
+  .bad-form--long input,
+  .bad-form--long textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 4px;
+  }
+  
+  .bad-form--long button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+  }
+  
+  /* ===== Bad Form #2: Layout Chaos ===== */
+  .bad-form--layout {
+    color: #aaa; /* BAD UX: low contrast text */
+  }
+  
+  /* BAD UX: Labels far from inputs and inconsistent alignment */
+  .bad-form--layout .row {
+    display: flex;
+    align-items: center;
+    margin: 3px 0;
+  }
+  
+  .bad-form--layout label {
+    width: 160px;
+    text-align: right;
+    margin-right: 6px;
+  }
+  
+  /* BAD UX: Very small input fields */
+  .bad-form--layout input {
+    width: 120px;
+    padding: 3px;
+  }
+  
+  .bad-form--layout button {
+    margin-top: 10px;
+    padding: 6px;
+    color: #aaa;
+  }
+  
+  /* ===== Bad Form #3: Hostile Validation ===== */
+  .bad-form--hostile {
+    border: 3px solid black;
+  }
+  
+  .bad-form--hostile label {
+    display: block;
+    margin-top: 12px;
+  }
+  
+  .bad-form--hostile input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid black;
+  }
+  
+  .bad-form--hostile button {
+    margin-top: 14px;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+  }
+  
+  /* BAD UX: Aggressive, vague error styling */
+  .bad-form--hostile .error {
+    display: none;
+    margin-top: 12px;
+    padding: 10px;
+    border: 3px solid black;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  

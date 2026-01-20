@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bad UX Forms (On Purpose)</title>
+
+  <!-- One shared CSS file -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Three Examples of Bad User Experience in Web Forms</h1>
+  <p>
+    These forms are intentionally poorly designed.  
+  </p>
+
+  <!-- ================= FORM 1 ================= -->
+  <section class="bad-form bad-form--long">
+    <h2>Bad Form #1</h2>
+
+    <form>
+      <label>Full Name *</label>
+      <input required>
+
+      <label>Email *</label>
+      <input type="email" required>
+
+      <label>Password *</label>
+      <input type="password" required>
+
+      <label>Address *</label>
+      <input required>
+
+      <label>City *</label>
+      <input required>
+
+      <label>Postal Code *</label>
+      <input required>
+
+      <label>Phone *</label>
+      <input required>
+
+      <label>Date of Birth *</label>
+      <input type="date" required>
+
+      <label>Info 1 *</label>
+      <input required>
+
+      <label>Info 2 *</label>
+      <input required>
+
+      <label>Tell us your life story *</label>
+      <textarea rows="5" required></textarea>
+
+      <button>Create Account</button>
+    </form>
+  </section>
+
+  <!-- ================= FORM 2 ================= -->
+  <section class="bad-form bad-form--layout">
+    <h2>Bad Form #2</h2>
+    <form>
+      <div class="row">
+        <label>Name</label>
+        <input>
+      </div>
+
+      <div class="row">
+        <label>Email</label>
+        <input type="email">
+      </div>
+
+      <div class="row">
+        <label>Subject</label>
+        <input>
+      </div>
+
+      <div class="row">
+        <label>Message</label>
+        <input>
+      </div>
+
+      <button>Send</button>
+    </form>
+  </section>
+
+  <!-- ================= FORM 3 ================= -->
+  <section class="bad-form bad-form--hostile">
+    <h2>Bad Form #3</h2>
+
+    <form onsubmit="return showError();">
+      <label>Card Number</label>
+      <input placeholder="1234 5678 9012 3456">
+
+      <label>Expiry</label>
+      <input placeholder="MM/YY">
+
+      <label>CVV</label>
+      <input placeholder="123">
+
+      <button>Pay Now</button>
+
+      <div class="error" id="errorBox">WRONG. TRY AGAIN.</div>
+    </form>
+  </section>
+
+  <script>
+    // BAD UX: Always shows the same unhelpful error message
+    function showError() {
+      document.getElementById("errorBox").style.display = "block";
+      return false;
+    }
+  </script>
+
+</body>
+</html>
